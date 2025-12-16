@@ -1,0 +1,22 @@
+#fichier: minipython.lark
+start: decl assign+ print_stmt
+ 
+# Déclarations
+decl: "int" var_list ";"
+var_list: CNAME ("," CNAME)*
+ 
+# Instructions
+assign: CNAME "=" expr ";"
+print_stmt: "print" "(" CNAME ")" ";"
+ 
+# Expressions
+?expr: CNAME "+" NUMBER -> add
+     | NUMBER
+     | CNAME
+ 
+# Tokens
+%import common.CNAME
+%import common.NUMBER
+%import common.WS
+%ignore WS
+ 

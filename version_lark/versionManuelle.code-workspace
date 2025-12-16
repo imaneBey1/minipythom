@@ -1,0 +1,21 @@
+{
+	"folders": [
+		{
+			"name": "versionManuelle",
+			"path": "../../versionManuelle"
+		},
+		{
+			"name": "version_lark",
+			"path": "."
+		},
+		{
+			"name": "Codes Sources",
+			"path": "../Codes Sources/Codes Sources"
+		},
+		{
+			"name": "Codes Sources",
+			"path": "../../../../Downloads/Codes Sources"
+		}
+	],
+	"settings": {}
+}
